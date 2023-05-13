@@ -1,4 +1,11 @@
-How to use react-router-dom?
+# Overview
+
+# Elements
+
+## `<Router>`
+
+- `Router / Routes / Route`
+- Surround _entire_ application with `<Router>` allows you to use `<Routes><Route> ...` through the application
 
 - Need to wrap your "pages" in some form of the `<Route>` element
 - surround your elements with the `<Router>` elements
