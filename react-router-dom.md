@@ -5,7 +5,11 @@ How to use react-router-dom?
 - link to any particular route with `<Route path='/about' />`
 - replace `<a ...>` with `<Link ...>`
 
-`Navigate`
+## `<Route>`
+- defines a page
+- is not a link to a page
+
+## `<Navigate>`
 
 - allows you, from within logic, to redirect to some other route
 - user interaction not necessary
