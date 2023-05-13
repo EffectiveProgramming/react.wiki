@@ -9,3 +9,4 @@ How to use react-router-dom?
 
 - allows you, from within logic, to redirect to some other route
 - user interaction not necessary
+`<Button ...>` onClick handler may or may not `<Navigate ...>` based on logic
