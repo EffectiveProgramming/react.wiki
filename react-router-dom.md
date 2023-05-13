@@ -1,20 +1,25 @@
 # Overview
 
+- a route is sorta like a page
+
 # Elements
 
 ## `<Router>`
 
 - `Router / Routes / Route`
 - Surround _entire_ application with `<Router>` allows you to use `<Routes><Route> ...` through the application
-
 - Need to wrap your "pages" in some form of the `<Route>` element
 - surround your elements with the `<Router>` elements
-- link to any particular route with `<Route path='/about' />`
-- replace `<a ...>` with `<Link ...>`
+- include any particular route with `<Route path='/about' />`
+
 
 ## `<Route>`
 - defines a page
 - is not a link to a page
+
+## `<Link>`
+
+- prefer `<Link ...>` to `<a ...>`
 
 ## `<Navigate>`
 
