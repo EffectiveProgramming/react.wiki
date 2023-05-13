@@ -4,24 +4,27 @@
 
 # Elements
 
-## `<Router>`
+## Router
 
 - `Router / Routes / Route`
 - Surround _entire_ application with `<Router>` allows you to use `<Routes><Route> ...` through the application
 - Need to wrap your "pages" in some form of the `<Route>` element
 
+## Routes
 
-## `<Route>`
+- all `<Route>` elements must live within a `<Routes>` element
+
+## Route
 
 - defines a page
 - is not a link to a page
 - inlines any particular _page_ with `<Route path='/about' />`
 
-## `<Link>`
+## Link
 
 - prefer `<Link ...>` to `<a ...>`
 
-## `<Navigate>`
+## Navigate
 
 - allows you, from within logic, to redirect to some other route
 - user interaction not necessary
