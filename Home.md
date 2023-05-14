@@ -31,19 +31,28 @@ How to `map` through a list of elements?
 
 ## Javascript
 
+- spread operator
+- destructuring
+
+## Concurrency
+
 - promises
 - async await
-- spread operator
-- desctructuring
 
-## React
+## State Management
+
+- zustand, redux
+
+## UI
 
 - react lifecycle
 - Context, useContext
 - State, useState
 
-## Packages
+## Navigation
 
 - react-router-dom
-- zustand, redux
+
+## Central Store
+
 - json-server
