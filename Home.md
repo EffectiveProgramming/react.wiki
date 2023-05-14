@@ -22,3 +22,28 @@ How to `map` through a list of elements?
    ))}
 </div>
 ```
+
+# Topics
+
+## Typescript
+
+- tbd
+
+## Javascript
+
+- promises
+- async await
+- spread operator
+- desctructuring
+
+## React
+
+- react lifecycle
+- Context, useContext
+- State, useState
+
+## Packages
+
+- react-router-dom
+- zustand, redux
+- json-server
