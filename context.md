@@ -25,6 +25,7 @@ function Component() {
       setFilteredItems(latestFilteredItems);
    }, [items]);
 }
+```
 
 # Functions
 
