@@ -17,6 +17,7 @@ How can I "refilter" and item list that has changed in the context?
 - `useState` to save the resulting filtered list
 - when the items in `useContext` change, then `useEffect` will fire and update the items represented in `useState` which will cause the component to redraw
 - question ... will the component redraw 2 times then? once when the items in `useContext` change then again, as a side effect of `useEffect` when when the items in `useState` change?
+- where can I put a `console.log(..)` statement that fires every time a component is updated/redraws?
 
 ```javascript
 function Component() {
