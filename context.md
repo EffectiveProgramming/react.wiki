@@ -8,6 +8,24 @@
 - On some level of the DOM, we insert a `Context` (conventionally knowns as a `Provider`) that exposes values of the `Context`
 - Generational children of the inserted `Context` can access the values of said `Context` via `useContext`
 
+## Tricky
+
+How can I "refilter" and item list that has changed in the context?
+
+- `useContext` to get ahold of **items**
+- `useEffect` to _filter_ the items from `useContext` to a stateful list
+- `useState` to save the resulting filtered list
+
+```javascript
+function Component() {
+   const { items } = useContext(ItemProvider);
+   const [filteredItems, setFilteredItems] = useState([]);
+   useEffect(() => {
+      const latestFilteredItems = items.filter((item) => { ... }
+      setFilteredItems(latestFilteredItems);
+   }, [items]);
+}
+
 # Functions
 
 ## createContext
