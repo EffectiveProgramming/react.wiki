@@ -4,6 +4,7 @@
 - updates to the state will cause the component to re-render
 - [not meant to be accessed by other components](https://stackoverflow.com/questions/53451584/is-it-possible-to-share-states-between-components-using-the-usestate-hook-in-r)
 - `useState` itself can only be invoked from within a react component
+- can be used [multiple times](https://bionicjulia.com/blog/generating-multiple-react-usestate-hooks) within a component
 
 # Example
 
