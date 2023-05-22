@@ -95,7 +95,7 @@ function SomeComponent() {
 
 ```
 
-### App.js
+### App
 
 - or just some component _higher_ than the current
 
