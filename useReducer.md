@@ -71,7 +71,7 @@ export default SomeContext
 
 ### Component
 
-- the component pulls in the context to handle state
+- the component pulls in the context to handle state management
 - when the context changes, the component will re-render
 - but really, the state is changing, in the context, causing the component to re-render
 
@@ -96,6 +96,8 @@ function SomeComponent() {
       </div>
    )
 }
+
+export default SomeComponent
 
 ```
 
