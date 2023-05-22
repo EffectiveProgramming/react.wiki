@@ -36,9 +36,9 @@ export default SomeReducer
 import { createContext, useReducer } from 'react'
 import SomeReducer from './SomeReducer'
 
-const SomeContext = createContext();
+export const SomeContext = createContext();
 
-function SomeProvider() {
+function SomeProvider({children}) {
 
    const SomeInitialState = {
       numberOfTries: 4,
@@ -60,20 +60,24 @@ function SomeProvider() {
 
    return (
       <SomeContext.Provider value={latestValues}>
-         // something
+         {children}
       </SomeContext.Provider>
    )
 
 }
+
+export default SomeProvider
 ```
 
 ### Component
 
 ```javascript
 
-import { useContext } from 'react'
+import { useContext, useEffect } from 'react'
+import { SomeContext } from '../contexts/SomeContext'
 
 function SomeComponent() {
+   const { numberOfTries, randomValueToGuess } = useContext(SomeContext)
 }
 
 ```
