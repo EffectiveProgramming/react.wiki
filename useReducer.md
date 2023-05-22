@@ -12,11 +12,11 @@
 
 function SomeReducer({ state, action }) {
    switch (action.type) {
-      case 'GUESS':
+      case 'GET_NUMBER_OF_PEOPLE':
          // some logic
          return {
             ...state,
-            numberOfTries: state.numberOfTries + 1,
+            numberOfPeople: action.payload,
          }
       default:
          return state
@@ -41,21 +41,21 @@ export const SomeContext = createContext();
 function SomeProvider({children}) {
 
    const SomeInitialState = {
-      numberOfTries: 4,
-      randomValueToGuess: 83
+      numberOfPeople: 0
    }
 
    const [state, dispatch] = useReducer(SomeReducer, SomeInitialState)
 
-   const makeGuess = () => {
-      const action = { type: 'GUESS', payload: 8 }
+   const fetchPeople = () => {
+      const response = fetch(...)
+      const data = response.json()
+      const action = { type: 'GET_NUMBER_OF_PEOPLE', payload: length(data.people) }
       dispatch(action)
    }
 
-   // the following ends up "numberOfTries": numberOfTries ... etc
    const latestValues = {
-      numberOfTries,
-      randomValueToGuess
+      numberOfPeople: state.numberOfPeople,
+      fetchPeople
    }
 
    return (
@@ -77,7 +77,20 @@ import { useContext, useEffect } from 'react'
 import { SomeContext } from '../contexts/SomeContext'
 
 function SomeComponent() {
-   const { numberOfTries, randomValueToGuess } = useContext(SomeContext)
+
+   // notice, unlike useState and useReducer
+   // useContext returns an object, not an array
+   const { numberOfPeople, fetchPeople } = useContext(SomeContext)
+
+   useEffect(() => {
+      fetchPeople()
+   }, [])
+
+   return (
+      <div>
+         <div>{numberOfPeople}</div>
+      </div>
+   )
 }
 
 ```
