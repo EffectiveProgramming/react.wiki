@@ -71,6 +71,10 @@ export default SomeContext
 
 ### Component
 
+- the component pulls in the context to handle state
+- when the context changes, the component will re-render
+- but really, the state is changing, in the context, causing the component to re-render
+
 ```javascript
 
 import { useContext, useEffect } from 'react'
@@ -98,6 +102,8 @@ function SomeComponent() {
 ### App
 
 - or just some component _higher_ than the current
+- we have to pull in a Provider
+- note that the provider is not the default export of the context
 
 ```javascript
 
