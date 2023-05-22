@@ -7,7 +7,7 @@
 
 # Example
 
-```javascript
+```jsx
 function ExampleComponent() {
 
    const [count, setCount] = useState(0)
