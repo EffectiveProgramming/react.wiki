@@ -4,23 +4,16 @@
 - mimics redux
 - https://www.robinwieruch.de/javascript-reducer/
 
+# Examples
+
+### Reducer File
+
 ```javascript
-const SomeInitialState = {
-   numberOfTries: 4,
-   randomValueToGuess: 83
-}
-
-const [state, dispatch] = useReducer(SomeContext, SomeInitialState)
-
-// ...
-
-dispatch({ action: 'GUESS', payload: 8 })
-
-// ...
 
 function SomeReducer({ state, action }) {
    switch (action.type) {
       case 'GUESS':
+         // some logic
          return {
             ...state,
             numberOfTries: state.numberOfTries + 1,
@@ -30,5 +23,54 @@ function SomeReducer({ state, action }) {
    }
 }
 
+export default SomeReducer
+```
+
+### Example File
+
+```javascript
+
+import { createContext, useReducer } from 'react'
+import SomeReducer from './SomeReducer'
+
+const SomeContext = createContext();
+
+function SomeProvider() {
+
+   const SomeInitialState = {
+      numberOfTries: 4,
+      randomValueToGuess: 83
+   }
+
+   const [state, dispatch] = useReducer(SomeReducer, SomeInitialState)
+
+   const makeGuess = () => {
+      const action = { type: 'GUESS', payload: 8 }
+      dispatch(action)
+   }
+
+   // the following ends up "numberOfTries": numberOfTries ... etc
+   const latestValues = {
+      numberOfTries,
+      randomValueToGuess
+   }
+
+   return (
+      <SomeContext.Provider value={latestValues}>
+         // something
+      </SomeContext.Provider>
+   )
+
+}
+```
+
+### Component
+
+```javascript
+
+import { useContext } from 'react'
+
+function SomeComponent() {
+}
 
 ```
