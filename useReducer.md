@@ -26,7 +26,10 @@ function SomeReducer({ state, action }) {
 export default SomeReducer
 ```
 
-### Example File
+### Context File
+
+- note that reducers can be used by Components
+- this specific example just happens to use it in a Context
 
 ```javascript
 
