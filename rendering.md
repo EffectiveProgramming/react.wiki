@@ -1,0 +1,10 @@
+# What are the rules around rendering react components
+
+There are [4 reasons](https://www.developerway.com/posts/react-re-renders-guide) a react component will re-render
+
+1. If a parent re-renders, then the children will re-render. Re-rendering cascades.
+1. If a component includes `useState` and the state changes, then the component will re-render.
+1. If a component includes `useContext` and the context changes, then the component will re-render.
+1. If a component includes a hook (like `useReducer`) that itself, includes `useState` or `useContext` and either of those 2 change within the hook, then the _host_ component will re-render
+
+ALERT: a component does **not** automatically re-render when its `props` change. `props` are passed _into_ the component ala constructor arguments.
