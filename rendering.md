@@ -18,3 +18,7 @@ There are [4 reasons](https://www.developerway.com/posts/react-re-renders-guide)
 - a component does **not** automatically re-render when its `props` change
 - note that `props` are passed _into_ the component via parent components
 - if a parent component re-renders, then the child component will re-render ... but not because the child's props changed but rather, because the parent re-rendered
+
+# References
+
+- https://codesandbox.io/s/part2-1-re-renders-because-of-state-ngh8uc?file=/src/App.tsx
