@@ -36,9 +36,9 @@ export default SomeReducer
 import { createContext, useReducer } from 'react'
 import SomeReducer from './SomeReducer'
 
-export const SomeContext = createContext();
+const SomeContext = createContext();
 
-function SomeProvider({children}) {
+export function SomeProvider({children}) {
 
    const SomeInitialState = {
       numberOfPeople: 0
@@ -66,7 +66,7 @@ function SomeProvider({children}) {
 
 }
 
-export default SomeProvider
+export default SomeContext
 ```
 
 ### Component
@@ -74,7 +74,7 @@ export default SomeProvider
 ```javascript
 
 import { useContext, useEffect } from 'react'
-import { SomeContext } from '../contexts/SomeContext'
+import SomeContext from '../context/SomeContext'
 
 function SomeComponent() {
 
@@ -92,5 +92,29 @@ function SomeComponent() {
       </div>
    )
 }
+
+```
+
+### App.js
+
+- or just some component _higher_ than the current
+
+```javascript
+
+import { SomeProvider } from '../context/SomeContext'
+
+function App() {
+
+   // ...
+
+   return (
+      <SomeProvider>
+         // ...
+      </SomeProvider>
+   )
+
+}
+
+export default App
 
 ```
