@@ -8,3 +8,9 @@ There are [4 reasons](https://www.developerway.com/posts/react-re-renders-guide)
 1. If a component includes a hook (like `useReducer`) that itself, includes `useState` or `useContext` and either of those 2 change within the hook, then the _host_ component will re-render
 
 ALERT: a component does **not** automatically re-render when its `props` change. `props` are passed _into_ the component ala constructor arguments.
+
+### TL;DR
+
+- change in `useState` and `useContext` trigger re-renders
+- in the component or in hooks used by the component
+- re-renders cascade
