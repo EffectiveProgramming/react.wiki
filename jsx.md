@@ -1,6 +1,6 @@
 # How to `map` through a list of elements?
 
-* the _function_ brackets are actually parens (...)
+* when returning a DOM, the surrounding brackets are actually parens (...)
 
 ```jsx
 <div>
